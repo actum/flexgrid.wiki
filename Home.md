@@ -5,9 +5,9 @@
 * http://www.mircozeiss.com/tiny-yet-powerful-grid-built-on-css-flex/ - bootstrap
 * http://imperavi.com/kube/css/grid/
 
-variable gutter
-equal heights
-remove gutter
-column count
-bootstrap replacement
-IE8?
+* variable gutter
+* equal heights
+* remove gutter
+* column count
+* bootstrap replacement
+* IE8?
