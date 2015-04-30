@@ -6,6 +6,7 @@
 * http://imperavi.com/kube/css/grid/
 
 * variable gutter
+* gutter via margin (need special div)
 * equal heights
 * remove gutter
 * column count
